@@ -111,25 +111,8 @@ GOOGLE_GENAI_API_KEY=your_google_gemini_api_key
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots here after uploading them.
-
-- Login Page
-- Registration Page
-- Home Page
-- Interview Report
-- Technical Questions
-- Behavioral Questions
-- Skill Gap Analysis
-- Resume PDF
-
----
-
 ## 🚀 Future Improvements
 
-- Resume upload using PDF parsing.
-- LinkedIn/GitHub/LeetCode profile integration.
 - AI-powered mock interview.
 - Voice-based interview simulation.
 - Company-specific interview preparation.
